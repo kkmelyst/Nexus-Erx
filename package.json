@@ -1,0 +1,1 @@
+{"dependencies":{"@whiskeysockets/baileys":"^6.7.0","pino":"^9.0.0","qrcode-terminal":"^0.12.0","sharp":"^0.33.0"},"description":"Bot para grupo de WhatsApp: figurinhas, abrir/fechar grupo e baixar vídeos de links (TikTok, Instagram, YouTube, Facebook, Kwai)","main":"index.js","name":"nexus-erx","scripts":{"start":"node index.js"},"type":"commonjs","version":"1.0.0"}
